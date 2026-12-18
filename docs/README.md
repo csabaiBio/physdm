@@ -11,11 +11,11 @@ My room is in 6.102 you can come to me with questions if needed. If you feel tha
 Please try to select a project based on your personal interest! Each project will have 3 slots which
 will be handed out on a 'first come, first served' basis! -> email: dudas.bence@ttk.elte.hu
 #### Contacts 
-Deutsch Norber: norbert.deutsch@ttk.elte.hu | Task 1,2  
-Ágnes Becsei: agnes.becsei@ttk.elte.hu | Task 3,4  
-Bendegúz Borkovits: borbende@phys-gs.elte.hu | Task 5,6  
-Regina Fiam: fregin@student.elte.hu | 7,8  
-Zoltán Kovács: k.ztoli17@gmail.com | 9,10  
+Deutsch Norber: norbert.deutsch@ttk.elte.hu | Task 1,2  | Exam: Biochemistry meeting room |  
+Ágnes Becsei: agnes.becsei@ttk.elte.hu | Task 3,4  | Exam: 5.57 (North Building) |  
+Bendegúz Borkovits: borbende@phys-gs.elte.hu | Task 5,6  | 3.72 (North Building) |  
+Regina Fiam: fregin@student.elte.hu | 7,8  | 5.103 (North Building) |  
+Zoltán Kovács: k.ztoli17@gmail.com | 9,10  |  3.72 (North Building) |  
 
 Personal project suggestions are welcome!  
 <!---
